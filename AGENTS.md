@@ -210,7 +210,7 @@ push.
 - **Worktree by default**: any session whose work will produce commits
   starts in its own worktree:
   ```bash
-  git worktree add ~/projets/wt/vim-plugin-manager/<topic> -b <topic>
+  git worktree add ~/projets/logout/vim-plugin-manager/wt/<topic> -b <topic>
   ```
   (run from the main clone; branch naming per CONTRIBUTING: `fix/*`,
   `feat/*`, `chore/*`). All work, commits and pushes happen there. The
@@ -218,7 +218,7 @@ push.
   worktree = one session.
 - **Worktree lifecycle**: push and PR integration happen from the
   worktree; when the work is merged, clean up with
-  `git worktree remove ~/projets/wt/vim-plugin-manager/<topic>` and
+  `git worktree remove ~/projets/logout/vim-plugin-manager/wt/<topic>` and
   delete the branch.
 - **Verify before acting**: before any commit, run
   `git branch --show-current`, `git status` and `git reflog -5`. Re-verify
